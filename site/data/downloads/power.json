@@ -1,55 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "zone": "NO1",
-    "points": 24,
-    "avg_nok": 2.4959,
-    "min_nok": 1.9813,
-    "min_at": "04:00",
-    "max_nok": 3.4249,
-    "max_at": "17:00"
-  },
-  {
-    "date": "2026-11-24",
-    "zone": "NO2",
-    "points": 24,
-    "avg_nok": 2.6216,
-    "min_nok": 2.0731,
-    "min_at": "03:00",
-    "max_nok": 3.6463,
-    "max_at": "17:00"
-  },
-  {
-    "date": "2026-11-24",
-    "zone": "NO3",
-    "points": 24,
-    "avg_nok": 1.4906,
-    "min_nok": 1.1233,
-    "min_at": "02:00",
-    "max_nok": 1.7957,
-    "max_at": "19:00"
-  },
-  {
-    "date": "2026-11-24",
-    "zone": "NO4",
-    "points": 24,
-    "avg_nok": 0.412,
-    "min_nok": 0.3026,
-    "min_at": "03:00",
-    "max_nok": 0.781,
-    "max_at": "07:00"
-  },
-  {
-    "date": "2026-11-24",
-    "zone": "NO5",
-    "points": 24,
-    "avg_nok": 2.5439,
-    "min_nok": 2.006,
-    "min_at": "03:00",
-    "max_nok": 3.5136,
-    "max_at": "17:00"
-  },
-  {
     "date": "2026-11-25",
     "zone": "NO1",
     "points": 24,
@@ -1498,5 +1448,55 @@
     "min_at": "23:00",
     "max_nok": 1.7906,
     "max_at": "09:00"
+  },
+  {
+    "date": "2026-12-24",
+    "zone": "NO1",
+    "points": 24,
+    "avg_nok": 1.4973,
+    "min_nok": 1.2692,
+    "min_at": "04:00",
+    "max_nok": 1.5645,
+    "max_at": "17:00"
+  },
+  {
+    "date": "2026-12-24",
+    "zone": "NO2",
+    "points": 24,
+    "avg_nok": 1.3822,
+    "min_nok": 1.04,
+    "min_at": "04:00",
+    "max_nok": 1.581,
+    "max_at": "17:00"
+  },
+  {
+    "date": "2026-12-24",
+    "zone": "NO3",
+    "points": 24,
+    "avg_nok": 1.3053,
+    "min_nok": 1.012,
+    "min_at": "04:00",
+    "max_nok": 1.5472,
+    "max_at": "14:00"
+  },
+  {
+    "date": "2026-12-24",
+    "zone": "NO4",
+    "points": 24,
+    "avg_nok": 0.3347,
+    "min_nok": 0.2548,
+    "min_at": "23:00",
+    "max_nok": 0.3701,
+    "max_at": "16:00"
+  },
+  {
+    "date": "2026-12-24",
+    "zone": "NO5",
+    "points": 24,
+    "avg_nok": 1.5032,
+    "min_nok": 1.4291,
+    "min_at": "03:00",
+    "max_nok": 1.5578,
+    "max_at": "17:00"
   }
 ]

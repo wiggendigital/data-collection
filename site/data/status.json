@@ -57,7 +57,7 @@
       "retries": 0,
       "failed": 0,
       "bytes": 21920181,
-      "slowest_ms": 226,
+      "slowest_ms": 382,
       "by_status": {
         "200": 1050,
         "404": 1
@@ -71,7 +71,7 @@
       "stock": 0,
       "examples": []
     },
-    "seconds": 106.4
+    "seconds": 106.1
   },
   "power": {
     "published": true,
@@ -80,8 +80,8 @@
     "expected": 150,
     "fetched": 5,
     "window": [
-      "2026-11-24",
-      "2026-12-23"
+      "2026-11-25",
+      "2026-12-24"
     ],
     "zones": {
       "NO1": "Oslo",
@@ -118,8 +118,8 @@
       "ok": 5,
       "retries": 0,
       "failed": 0,
-      "bytes": 16770,
-      "slowest_ms": 36,
+      "bytes": 16655,
+      "slowest_ms": 34,
       "by_status": {
         "200": 6
       }
@@ -127,9 +127,9 @@
     "seconds": 1.3
   },
   "run": {
-    "started": "2026-12-23T12:24:54Z",
-    "finished": "2026-12-23T12:26:42Z",
-    "seconds": 107.7,
+    "started": "2026-12-24T12:34:03Z",
+    "finished": "2026-12-24T12:35:51Z",
+    "seconds": 107.5,
     "ok": true,
     "partial": false,
     "agent": "portfolio-data-sample/1.0 (+https://wiggendigital.github.io/data-collection/)"
